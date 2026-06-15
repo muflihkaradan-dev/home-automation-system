@@ -1,0 +1,29 @@
+# Keil generated folders
+Objects/
+Listings/
+
+# Keil generated files
+*.bak
+*.dep
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.iex
+*.htm
+
+# Keil user specific files
+*.uvgui*
+EventRecorderStub.scvd
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
